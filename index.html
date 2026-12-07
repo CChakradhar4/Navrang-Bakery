@@ -1,152 +1,408 @@
 ﻿
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Navrang Bakery | Freshly Baked Happiness</title>
+    <meta name="description" content="Discover beautiful fresh flowers, roses and handcrafted bouquets at Flower World.">
+
+    <title>Flower World | Beautiful Flowers, Beautiful Moments</title>
 
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
     <!-- HEADER -->
-    <header>
-        <h1>🍰 Navrang Bakery</h1>
+    <header class="header">
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#products">Products</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-
-    <!-- HOME -->
-    <section id="home" class="hero">
-
-        <h2>Freshly Baked Happiness!</h2>
-
-        <p>
-            Delicious Cakes, Pastries,
-            Cookies and Fresh Bread.
-        </p>
-
-        <a href="#products" class="btn">
-            Explore Our Products
+        <a href="#home" class="logo">
+            Flower <span>World</span>
         </a>
 
-    </section>
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+            ☰
+        </button>
 
-    <!-- ABOUT -->
-    <section id="about" class="about">
+        <nav class="navbar" id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#collections">Collections</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-        <h2>Welcome to Navrang Bakery</h2>
+    </header>
 
-        <p>
-            We bring sweetness to every celebration.
-            Explore our delicious cakes, pastries,
-            cookies and freshly baked treats.
-            Every occasion deserves something special!
-        </p>
 
-    </section>
+    <main>
 
-    <!-- PRODUCTS -->
-    <section id="products">
+        <!-- HERO SECTION - IMAGE 1 -->
 
-        <h2>Our Delicious Products</h2>
+        <section class="hero" id="home">
 
-        <div class="products">
+            <img
+                class="hero-image"
+                src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1800&q=85"
+                alt="Beautiful fresh flowers in a colourful arrangement">
 
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600"
-                     alt="Birthday Cake">
+            <div class="hero-overlay"></div>
 
-                <h3>Birthday Cakes</h3>
-                <p>Beautiful cakes for celebrations.</p>
-                <h4>Starting at ₹450</h4>
+            <div class="hero-content">
+
+                <p class="eyebrow">WELCOME TO FLOWER WORLD</p>
+
+                <h1>
+                    Flowers That Make
+                    Every Moment Special
+                </h1>
+
+                <p>
+                    Bring beauty, colour and happiness
+                    into every occasion.
+                </p>
+
+                <a href="#collections" class="main-button">
+                    Explore Flowers
+                </a>
+
             </div>
 
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=600"
-                     alt="Chocolate Pastry">
+        </section>
 
-                <h3>Chocolate Pastries</h3>
-                <p>Rich and creamy chocolate treats.</p>
-                <h4>Starting at ₹60</h4>
+
+        <!-- ABOUT SECTION - IMAGE 2 -->
+
+        <section class="about section-padding" id="about">
+
+            <div class="about-image">
+
+                <img
+                    src="https://www.flowerstation.co.uk/cdn/shop/files/img1_fd09b8da-7bc0-4594-8420-09c94cdefab5.jpg?v=1722265849"
+                    alt="Florist arranging beautiful flowers">
+
             </div>
 
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600"
-                     alt="Fresh Bread">
+            <div class="about-content">
 
-                <h3>Fresh Bread</h3>
-                <p>Soft and delicious baked bread.</p>
-                <h4>Starting at ₹40</h4>
+                <p class="eyebrow">A LITTLE ABOUT US</p>
+
+                <h2>
+                    Bringing Nature's Beauty Closer to You
+                </h2>
+
+                <p>
+                    Flowers have a special way of expressing emotions.
+                    At Flower World, we celebrate the beauty of flowers
+                    and the happiness they bring to everyday moments.
+                </p>
+
+                <p>
+                    Explore a variety of floral arrangements for
+                    celebrations, thoughtful gifts and special occasions.
+                </p>
+
+                <a href="#contact" class="text-link">
+                    Get in Touch →
+                </a>
+
             </div>
 
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600"
-                     alt="Cookies">
+        </section>
 
-                <h3>Cookies</h3>
-                <p>Crispy and tasty cookies.</p>
-                <h4>Starting at ₹80</h4>
+
+        <!-- COLLECTIONS SECTION - IMAGES 3, 4 AND 5 -->
+
+        <section class="collections section-padding" id="collections">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">OUR FLOWER COLLECTION</p>
+
+                <h2>Find Your Perfect Flowers</h2>
+
+                <p>
+                    Beautiful blooms for every mood and occasion.
+                </p>
+
             </div>
 
-        </div>
 
-    </section>
+            <div class="collection-grid">
 
-    <!-- CONTACT -->
-    <section id="contact">
 
-        <h2>Contact Us</h2>
+                <!-- ROSES - IMAGE 3 -->
 
-        <form id="contactForm">
+                <article class="collection-card">
 
-            <input type="text"
-                   id="name"
-                   placeholder="Your Name"
-                   required>
+                    <div class="card-image">
 
-            <input type="email"
-                   id="email"
-                   placeholder="Your Email"
-                   required>
+                        <img
+                            src="https://davinciflower.com/cdn/shop/articles/Meaning_of_Popular_Flowers_Roses_Lilies_Tulips_Their_Symbolism.webp?v=1766221621"
+                            alt="Pink roses and lilies">
 
-            <textarea id="message"
-                      placeholder="Your Enquiry"
-                      required></textarea>
+                    </div>
 
-            <button type="submit">
-                Submit Enquiry
-            </button>
+                    <div class="card-content">
 
-            <p id="formMessage"></p>
+                        <h3>Rose Collection</h3>
 
-        </form>
+                        <p>
+                            Elegant roses to express love,
+                            care and appreciation.
+                        </p>
 
-    </section>
+                    </div>
+
+                </article>
+
+
+                <!-- BOUQUETS - IMAGE 4 -->
+
+                <article class="collection-card">
+
+                    <div class="card-image">
+
+                        <img
+                            src="https://media.interflora.co.uk/i/interflora/STHT0200-1.png"
+                            alt="Luxury mixed flower bouquet">
+
+                    </div>
+
+                    <div class="card-content">
+
+                        <h3>Beautiful Bouquets</h3>
+
+                        <p>
+                            Colourful floral combinations
+                            for memorable moments.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FRESH FLOWERS - IMAGE 5 -->
+
+                <article class="collection-card">
+
+                    <div class="card-image">
+
+                        <img
+                            src="https://matla-flowers.com.ua/image/cache/catalog/zriztulip_Antarctica2-1000x1000.jpg"
+                            alt="Fresh white tulips">
+
+                    </div>
+
+                    <div class="card-content">
+
+                        <h3>Fresh Flowers</h3>
+
+                        <p>
+                            Fresh and graceful flowers
+                            to brighten your day.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- GALLERY SECTION - IMAGES 6, 7, 8 AND 9 -->
+
+        <section class="gallery section-padding" id="gallery">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">FLOWER GALLERY</p>
+
+                <h2>Nature's Colourful Details</h2>
+
+                <p>
+                    A closer look at the beauty of flowers.
+                </p>
+
+            </div>
+
+
+            <div class="gallery-grid">
+
+
+                <!-- IMAGE 6 -->
+
+                <div class="gallery-item">
+
+                    <img
+                        src="https://wesflowers.com/cdn/shop/collections/professional-florist-collection-header-image-for-bestselling-flowers-popular-arrangements-with-vibrant-colors-customer-favorites-1200x800px-without-text-realistic.png?v=1768800236"
+                        alt="Colourful flower display">
+
+                    <div class="gallery-caption">
+                        Nature's Colours
+                    </div>
+
+                </div>
+
+
+                <!-- IMAGE 7 -->
+
+                <div class="gallery-item">
+
+                    <img
+                        src="https://gomagcdn.ro/domains2/livrarecadouri.ro/files/product/original/buchet-din-51-bujori-roz-alb-bucuresti-copie-1460554978.jpg"
+                        alt="Pink peony bouquet">
+
+                    <div class="gallery-caption">
+                        The Beauty of Peonies
+                    </div>
+
+                </div>
+
+
+                <!-- IMAGE 8 -->
+
+                <div class="gallery-item">
+
+                    <img
+                        src="https://hanamo.itembox.design/product/003/000000000328/000000000328-02-xl.jpg?t=20250620144331"
+                        alt="Sunflowers and white lilies">
+
+                    <div class="gallery-caption">
+                        Colourful Blooms
+                    </div>
+
+                </div>
+
+
+                <!-- IMAGE 9 -->
+
+                <div class="gallery-item">
+
+                    <img
+                        src="https://static-assets-prod.fnp.com/images/pr/philippines/l/v20220111163031/vibrant-mixed-flowers-wrapped-bouquet_4.jpg"
+                        alt="Colourful wrapped gift bouquet">
+
+                    <div class="gallery-caption">
+                        Beautiful Gifts
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION - IMAGE 10 -->
+
+        <section class="contact section-padding" id="contact">
+
+            <div class="contact-image">
+
+               <img
+    src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=1200&q=85"
+    alt="Beautiful colourful floral arrangement">
+                    src="https://cdn.agroklub.com/upload/images/text/kako-da-odaberete-pravo-cvece-za-dragu-zenu.jpg"
+                    alt="Floral craftsmanship and bouquet arrangement">
+
+            </div>
+
+
+            <div class="contact-content">
+
+                <p class="eyebrow">LET'S CONNECT</p>
+
+                <h2>
+                    Make Someone's Day Beautiful
+                </h2>
+
+                <p>
+                    Have a question or want to know more about
+                    our flower collections? Send us a message.
+                </p>
+
+
+                <form id="contactForm">
+
+                    <label for="name">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required>
+
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+
+
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="Write your message..."
+                        required>
+                    </textarea>
+
+
+                    <button type="submit" class="main-button">
+                        Send Message
+                    </button>
+
+                    <p
+                        id="formMessage"
+                        class="form-message"
+                        aria-live="polite">
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
 
     <!-- FOOTER -->
-    <footer>
 
-        <h3>Navrang Bakery</h3>
+    <footer class="footer">
 
-        <p>Vijayawada, Andhra Pradesh</p>
+        <a href="#home" class="footer-logo">
+            Flower <span>World</span>
+        </a>
 
-        <p>© 2026 Navrang Bakery. All Rights Reserved.</p>
+        <p>
+            Celebrating the beauty of flowers and special moments.
+        </p>
 
-        <p>Academic demonstration website.</p>
+        <p class="copyright">
+            © <span id="year"></span>
+            Flower World. All rights reserved.
+        </p>
 
     </footer>
-
-    <script src="script.js"></script>
 
 </body>
 </html>
